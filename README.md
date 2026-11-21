@@ -1,5 +1,7 @@
 # NLP-Studio
 
+[![PyPI: NLPPlus](https://img.shields.io/pypi/v/NLPPlus?label=PyPI%20NLPPlus&logo=pypi&logoColor=white)](https://pypi.org/project/NLPPlus/) [![npm: nlpplus](https://img.shields.io/npm/v/nlpplus?label=npm%20nlpplus&logo=npm)](https://www.npmjs.com/package/nlpplus)
+
 An online editor for [NLP++](https://visualtext.org) analyzers, modeled after the
 [NLP++ VS Code extension](https://github.com/VisualText/vscode-nlp) (`dehilster.nlp`).
 
