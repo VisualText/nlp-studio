@@ -147,6 +147,6 @@ anywhere.
 |---|---|
 | [vscode-nlp](https://github.com/VisualText/vscode-nlp) | Source of the extension, TextMate grammars, themes, and view logic |
 | [nlp-engine](https://github.com/VisualText/nlp-engine) | The C++ engine; release assets are baked into the phase-1 image |
-| [npm-package-nlpengine](https://github.com/VisualText/npm-package-nlpengine) | `nlpplus` Node addon — the intended phase-2 server runtime |
+| [npm-package-nlpengine](https://github.com/VisualText/npm-package-nlpengine) | [`nlpplus`](https://www.npmjs.com/package/nlpplus) Node addon — the intended phase-2 server runtime |
 | [nlp-compile-service](https://github.com/VisualText/nlp-compile-service) | Cloud compile for compiled-mode analyzers; reusable as-is |
 | [analyzers](https://github.com/VisualText/analyzers) | Tutorial and sample analyzers seeded into the workspace |
