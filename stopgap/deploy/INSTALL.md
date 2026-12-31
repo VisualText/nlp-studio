@@ -85,6 +85,16 @@ working fallback if this nginx file is ever lost.
 Takes a few minutes. Until it completes, HTTPS will warn about an invalid
 certificate. That is expected, not a misconfiguration.
 
+AutoSSL also renews the certificate, and both need two folders of
+`/.well-known/` to answer without a password. Check that before running it, and
+if a renewal ever fails:
+
+    # Must be 404, not 401 and not a redirect.
+    curl -s -o /dev/null -w '%{http_code}\n' http://studio.visualtext.org/.well-known/acme-challenge/x
+
+A 401 means that nginx has an older `nginx-studio.conf`. That is how the
+certificate came to expire on 2026-12-26.
+
 ## 6. Verify
 
     U=david:PASSWORD
@@ -104,6 +114,9 @@ certificate. That is expected, not a misconfiguration.
       -H "Sec-WebSocket-Version: 13" -H "Sec-WebSocket-Key: $(openssl rand -base64 16)" \
       'https://studio.visualtext.org/?type=ExtensionHost' > /tmp/ws.out 2>&1
     grep -a 'HTTP/' /tmp/ws.out
+
+    # 5. plain HTTP must redirect (301), and never ask for the password (401)
+    curl -s -o /dev/null -w '%{http_code}\n' 'http://studio.visualtext.org/?x'
 
 Run these in this order. Checking anonymous access on its own proves nothing
 -- the cache bypass only appears after an authenticated request has populated
