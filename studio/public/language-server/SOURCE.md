@@ -2,7 +2,7 @@
 
 The NLP++ language server built for a Web Worker. It is `dist/browserServer.js` from
 [VisualText/vscode-nlp](https://github.com/VisualText/vscode-nlp), production build, at
-tag `v4.3.26` (`4d4e0d07`). It has the same handlers as the extension's language
+tag `v4.3.27` (`4240e029`). It has the same handlers as the extension's language
 server.
 
 The page sends it the analyzer's files with the `nlp/workspaceFiles` notification; see
